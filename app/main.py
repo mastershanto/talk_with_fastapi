@@ -6,6 +6,8 @@ from app.modules.todo_module.presentation.routes import router as todo_router
 from app.modules.auth_module.presentation.routes import router as auth_router
 from app.modules.ai_module.presentation.routes import router as ai_router
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title=settings.app_name,
     version=settings.version,
